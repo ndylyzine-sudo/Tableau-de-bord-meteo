@@ -1,0 +1,293 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:20px;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:100%;
+    max-width:450px;
+}
+
+/* ===========================
+   CARTE PRINCIPALE
+=========================== */
+
+.weather-card{
+
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+    text-align:center;
+
+    color:#fff;
+
+    animation:fadeIn .8s ease;
+}
+
+/* ===========================
+   TITRE
+=========================== */
+
+.weather-card h1{
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+}
+
+.weather-card h1 i{
+
+    margin-right:10px;
+
+    color:#FFD54F;
+}
+
+/* ===========================
+   SELECT
+=========================== */
+
+.select-box{
+
+    margin-bottom:25px;
+
+    text-align:left;
+}
+
+.select-box label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:15px;
+}
+
+.select-box select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    background:white;
+
+    color:#333;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.select-box select:hover{
+
+    transform:scale(1.02);
+}
+
+/* ===========================
+   NOM DE LA VILLE
+=========================== */
+
+.city-name{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+/* ===========================
+   ICONE
+=========================== */
+
+.weather-icon{
+
+    font-size:80px;
+
+    margin:15px 0;
+}
+
+/* ===========================
+   TEMPERATURE
+=========================== */
+
+.temperature{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+}
+
+/* ===========================
+   ETAT DU CIEL
+=========================== */
+
+.sky{
+
+    font-size:22px;
+
+    margin-bottom:30px;
+
+    font-weight:500;
+}
+
+/* ===========================
+   CARTES
+=========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+}
+
+.card{
+
+    background:rgba(255,255,255,.20);
+
+    border-radius:18px;
+
+    padding:22px;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(255,255,255,.30);
+}
+
+.card i{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+    color:#FFD54F;
+}
+
+.card h3{
+
+    font-size:18px;
+
+    margin-bottom:10px;
+}
+
+.card p{
+
+    font-size:24px;
+
+    font-weight:bold;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:600px){
+
+.weather-card{
+
+    padding:20px;
+}
+
+.weather-card h1{
+
+    font-size:24px;
+}
+
+.city-name{
+
+    font-size:24px;
+}
+
+.temperature{
+
+    font-size:48px;
+}
+
+.weather-icon{
+
+    font-size:70px;
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+}
+
+.card{
+
+    padding:18px;
+}
+
+.card p{
+
+    font-size:22px;
+}
+
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord Météo</title>
+
+    <!-- Police Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icônes -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="weather-card">
+
+        <h1>
+            <i class="fa-solid fa-cloud-sun"></i>
+            Tableau de Bord Météo
+        </h1>
+
+        <div class="select-box">
+            <label>Choisissez une ville</label>
+
+            <select id="citySelect">
+                <option value="abidjan">Abidjan</option>
+                <option value="yamoussoukro">Yamoussoukro</option>
+                <option value="bouake">Bouaké</option>
+                <option value="sanpedro">San-Pédro</option>
+                <option value="korhogo">Korhogo</option>
+                <option value="man">Man</option>
+            </select>
+        </div>
+
+        <div class="city-name" id="cityName">
+            Abidjan
+        </div>
+
+        <div class="weather-icon" id="weatherIcon">
+            ☀️
+        </div>
+
+        <div class="temperature" id="temperature">
+            31°C
+        </div>
+
+        <div class="sky" id="sky">
+            Ensoleillé
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa-solid fa-droplet"></i>
+                <h3>Humidité</h3>
+                <p id="humidity">75%</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-wind"></i>
+                <h3>Vent</h3>
+                <p id="wind">14 km/h</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
